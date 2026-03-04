@@ -1,0 +1,6 @@
+20          // Vie
+1500        // Vitesse Timer
+Laine       // Drop
+false       // Nocturne
+false       // Peureux
+false       // Hostile

@@ -1,0 +1,9 @@
+30          // Vie
+800         // Vitesse Timer
+Pomme       // Drop
+true        // Nocturne
+false       // Peureux
+true        // Hostile
+4           // Distance
+10          // Degats
+melee       // Type d'attaque

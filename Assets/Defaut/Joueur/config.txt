@@ -1,0 +1,5 @@
+100          // Vie
+5           // Degats
+melee       // Type d'attaque
+1           // Distance
+0           // Argent

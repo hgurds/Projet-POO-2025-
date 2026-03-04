@@ -1,0 +1,2 @@
+15          //Points de faim
+5           //Points d'hydration

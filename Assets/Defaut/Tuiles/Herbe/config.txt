@@ -1,0 +1,2 @@
+true            // Est Libre
+false           // Generee Aleatoirement

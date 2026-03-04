@@ -1,0 +1,4 @@
+Foret,Plaine
+Herbe
+Arbre:15:20,diamant:0:1,fer:0:3
+Poulet:0:3

@@ -1,0 +1,6 @@
+15          // Vie
+500         // Vitesse Timer
+Lingot_d'or // Drop
+true        // Nocturne
+true        // Peureux
+false       // Hostile

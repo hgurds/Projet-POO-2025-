@@ -1,0 +1,3 @@
+0           // Efficacite
+23          // Degats
+20          // Durabilite

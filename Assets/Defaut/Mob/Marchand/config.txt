@@ -1,0 +1,6 @@
+30          // Vie
+0           // Vitesse Timer
+null        // Drop
+false       // Nocturne
+true        // Peureux
+false       // Hostile

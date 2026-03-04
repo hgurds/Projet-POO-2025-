@@ -1,0 +1,4 @@
+Plaine,Foret
+Herbe,Eau
+Arbre:3:8,Pousse de ble:4:9,fer:0:3
+Poulet:0:2

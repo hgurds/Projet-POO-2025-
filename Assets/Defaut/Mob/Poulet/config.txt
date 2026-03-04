@@ -1,0 +1,6 @@
+15          // Vie
+1000        // Vitesse Timer
+Viande      // Drop
+false       // Nocturne
+false       // Peureux
+false       // Hostile

@@ -1,0 +1,9 @@
+25          // Vie
+800         // Vitesse Timer
+null        // Drop
+false       // Nocturne
+false       // Peureux
+true        // Hostile
+5           // Distance
+20          // Degats
+explosion   // Type d'attaque

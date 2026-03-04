@@ -1,0 +1,2 @@
+#!/bin/bash
+java -jar UPC_Mine.jar

@@ -1,0 +1,4 @@
+Desert,Mer
+Sable
+or:0:1
+Zombie:0:0

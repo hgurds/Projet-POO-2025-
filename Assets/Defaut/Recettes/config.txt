@@ -1,0 +1,13 @@
+Baton:3000:Bois,20
+Lit:1000:Bois,20:Laine,15
+Lingot_d'or:8000:or,1
+Lingot_fer:5000:fer,1
+Lingot_diamant:10000:diamant,1
+Epee en Bois:5000:Bois,20:Baton,10
+Epee en Fer:7000:Lingot_fer,20:Baton,1
+Epee en Or:10000:Lingot_d'or,20:Baton,10
+Epee en Diamant:15000:Lingot_diamant,20:Baton,10
+Hache en Bois:2000:Bois,15:Baton,10
+Hache en Fer:3000:Lingot_fer,15:Baton,10
+Hache en Or:6000:Lingot_d'or,15:Baton,10
+Hache en Diamant:10000:Lingot_diamant,15:Baton,10
